@@ -8,6 +8,8 @@
 - cookie-parser (JWT stored in cookie)
 - dotenv
 
+
+
 ## Prerequisites
 - Node.js installed
 - MongoDB running (local or hosted)
