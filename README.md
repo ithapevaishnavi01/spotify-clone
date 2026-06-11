@@ -7,6 +7,7 @@
 - Authentication helpers: jsonwebtoken, bcryptjs
 - cookie-parser (JWT stored in cookie)
 - dotenv
+- 
 
 ## Prerequisites
 - Node.js installed
